@@ -3446,6 +3446,16 @@
         "hash": "968007cd881d28ba",
         "path": "photos/44/448_Corolla_Cross_2025/968007cd881d28ba.jpg",
         "src": "https://upload.wikimedia.org/wikipedia/commons/f/fd/2020_Toyota_Corolla_Cross_-_Front_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+      },
+      {
+        "hash": "44a0c6678dbfdd15",
+        "path": "photos/44/448_Corolla_Cross_2025/44a0c6678dbfdd15.jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/1/12/2025_Toyota_Corolla_Cross_Hybrid_Auto_Zuerich_2025_DSC_3404.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+      },
+      {
+        "hash": "6641e8c0b03ef5b4",
+        "path": "photos/44/448_Corolla_Cross_2025/6641e8c0b03ef5b4.jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/e/e9/2025_Toyota_Corolla_Cross_Hybrid_Auto_Zuerich_2025_DSC_3405.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
       }
     ],
     "state": "fetched",
@@ -25302,6 +25312,11 @@
         "hash": "ab004b851c583ce7",
         "path": "photos/47/478_Pathfinder_2026/ab004b851c583ce7.jpg",
         "src": "https://upload.wikimedia.org/wikipedia/commons/4/40/2019_Nissan_Pathfinder%2C_Front_Right%2C_09-20-2020.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+      },
+      {
+        "hash": "f8c688b61e3cd8ae",
+        "path": "photos/47/478_Pathfinder_2026/f8c688b61e3cd8ae.jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/2/28/05-07_Nissan_Pathfinder_.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
       }
     ],
     "state": "fetched",
@@ -46993,6 +47008,33 @@
     "state": "no_photos",
     "year": 2028
   },
+  "526:HV50B:2026": {
+    "first_seen": "2026-12-11T20:48:09.580170+00:00",
+    "make_id": 526,
+    "make_name": "INTERNATIONAL",
+    "model": "HV50B",
+    "photos": [],
+    "state": "no_photos",
+    "year": 2026
+  },
+  "526:HV50B:2027": {
+    "first_seen": "2026-12-11T20:48:09.580170+00:00",
+    "make_id": 526,
+    "make_name": "INTERNATIONAL",
+    "model": "HV50B",
+    "photos": [],
+    "state": "no_photos",
+    "year": 2027
+  },
+  "526:HV50B:2028": {
+    "first_seen": "2026-12-11T20:48:09.580170+00:00",
+    "make_id": 526,
+    "make_name": "INTERNATIONAL",
+    "model": "HV50B",
+    "photos": [],
+    "state": "no_photos",
+    "year": 2028
+  },
   "526:HV513:2025": {
     "first_seen": "2026-05-30T07:18:27.845866+00:00",
     "make_id": 526,
@@ -47133,6 +47175,33 @@
     "make_id": 526,
     "make_name": "INTERNATIONAL",
     "model": "HV609",
+    "photos": [],
+    "state": "no_photos",
+    "year": 2028
+  },
+  "526:HV60G+:2026": {
+    "first_seen": "2026-12-11T20:48:09.580170+00:00",
+    "make_id": 526,
+    "make_name": "INTERNATIONAL",
+    "model": "HV60G+",
+    "photos": [],
+    "state": "no_photos",
+    "year": 2026
+  },
+  "526:HV60G+:2027": {
+    "first_seen": "2026-12-11T20:48:09.580170+00:00",
+    "make_id": 526,
+    "make_name": "INTERNATIONAL",
+    "model": "HV60G+",
+    "photos": [],
+    "state": "no_photos",
+    "year": 2027
+  },
+  "526:HV60G+:2028": {
+    "first_seen": "2026-12-11T20:48:09.580170+00:00",
+    "make_id": 526,
+    "make_name": "INTERNATIONAL",
+    "model": "HV60G+",
     "photos": [],
     "state": "no_photos",
     "year": 2028
@@ -49443,6 +49512,33 @@
     "make_id": 526,
     "make_name": "INTERNATIONAL",
     "model": "MV60E",
+    "photos": [],
+    "state": "no_photos",
+    "year": 2028
+  },
+  "526:MV60H:2026": {
+    "first_seen": "2026-12-11T20:48:09.580170+00:00",
+    "make_id": 526,
+    "make_name": "INTERNATIONAL",
+    "model": "MV60H",
+    "photos": [],
+    "state": "no_photos",
+    "year": 2026
+  },
+  "526:MV60H:2027": {
+    "first_seen": "2026-12-11T20:48:09.580170+00:00",
+    "make_id": 526,
+    "make_name": "INTERNATIONAL",
+    "model": "MV60H",
+    "photos": [],
+    "state": "no_photos",
+    "year": 2027
+  },
+  "526:MV60H:2028": {
+    "first_seen": "2026-12-11T20:48:09.580170+00:00",
+    "make_id": 526,
+    "make_name": "INTERNATIONAL",
+    "model": "MV60H",
     "photos": [],
     "state": "no_photos",
     "year": 2028
