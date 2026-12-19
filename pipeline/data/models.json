@@ -53335,6 +53335,41 @@
     "state": "no_photos",
     "year": 2028
   },
+  "583:Supersports:2027": {
+    "first_seen": "2026-12-19T10:01:04.704372+00:00",
+    "make_id": 583,
+    "make_name": "BENTLEY",
+    "model": "Supersports",
+    "photos": [
+      {
+        "hash": "548a09cea839767f",
+        "path": "photos/58/583_Supersports_2027/548a09cea839767f.jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Bentley_Continental_Supersports_ISR_%285546174383%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+      },
+      {
+        "hash": "4cc625829505ba4e",
+        "path": "photos/58/583_Supersports_2027/4cc625829505ba4e.jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Bentley_Continental_Supersports_ISR_%285546174967%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+      }
+    ],
+    "state": "fetched",
+    "year": 2027
+  },
+  "583:Supersports:2028": {
+    "first_seen": "2026-12-19T10:01:04.704372+00:00",
+    "make_id": 583,
+    "make_name": "BENTLEY",
+    "model": "Supersports",
+    "photos": [
+      {
+        "hash": "548a09cea839767f",
+        "path": "photos/58/583_Supersports_2028/548a09cea839767f.jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Bentley_Continental_Supersports_ISR_%285546174383%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+      }
+    ],
+    "state": "fetched",
+    "year": 2028
+  },
   "584:718 Boxster:2025": {
     "first_seen": "2026-05-30T07:18:27.845866+00:00",
     "make_id": 584,
