@@ -12416,7 +12416,7 @@
     "make_name": "BMW",
     "model": "540i",
     "photos": [],
-    "state": "pending",
+    "state": "no_photos",
     "year": 2029
   },
   "452:550e:2025": {
@@ -12461,7 +12461,7 @@
     "make_name": "BMW",
     "model": "550e",
     "photos": [],
-    "state": "pending",
+    "state": "no_photos",
     "year": 2029
   },
   "452:740:2027": {
@@ -12509,7 +12509,7 @@
     "make_name": "BMW",
     "model": "740",
     "photos": [],
-    "state": "pending",
+    "state": "no_photos",
     "year": 2029
   },
   "452:740i:2025": {
@@ -12590,7 +12590,7 @@
     "make_name": "BMW",
     "model": "750e",
     "photos": [],
-    "state": "pending",
+    "state": "no_photos",
     "year": 2029
   },
   "452:760i:2025": {
@@ -12680,7 +12680,7 @@
     "make_name": "BMW",
     "model": "C 400 GT",
     "photos": [],
-    "state": "pending",
+    "state": "no_photos",
     "year": 2029
   },
   "452:CE 02:2025": {
@@ -12821,7 +12821,7 @@
     "make_name": "BMW",
     "model": "F 450 GS",
     "photos": [],
-    "state": "pending",
+    "state": "no_photos",
     "year": 2029
   },
   "452:F 800 GS:2025": {
@@ -12884,7 +12884,7 @@
     "make_name": "BMW",
     "model": "F 850 GS",
     "photos": [],
-    "state": "pending",
+    "state": "no_photos",
     "year": 2029
   },
   "452:F 900 GS Adventure:2025": {
@@ -12929,7 +12929,7 @@
     "make_name": "BMW",
     "model": "F 900 GS Adventure",
     "photos": [],
-    "state": "pending",
+    "state": "no_photos",
     "year": 2029
   },
   "452:F 900 GS-P:2025": {
@@ -12965,7 +12965,7 @@
     "make_name": "BMW",
     "model": "F 900 GS-P",
     "photos": [],
-    "state": "pending",
+    "state": "no_photos",
     "year": 2029
   },
   "452:F 900 GS:2025": {
@@ -13010,7 +13010,7 @@
     "make_name": "BMW",
     "model": "F 900 GS",
     "photos": [],
-    "state": "pending",
+    "state": "no_photos",
     "year": 2029
   },
   "452:F 900 R:2025": {
@@ -13055,7 +13055,7 @@
     "make_name": "BMW",
     "model": "F 900 R",
     "photos": [],
-    "state": "pending",
+    "state": "no_photos",
     "year": 2029
   },
   "452:F 900 XR:2025": {
@@ -13100,7 +13100,7 @@
     "make_name": "BMW",
     "model": "F 900 XR",
     "photos": [],
-    "state": "pending",
+    "state": "no_photos",
     "year": 2029
   },
   "452:G 310 GS:2025": {
@@ -13163,7 +13163,7 @@
     "make_name": "BMW",
     "model": "K 1600 B",
     "photos": [],
-    "state": "pending",
+    "state": "no_photos",
     "year": 2029
   },
   "452:K 1600 GT:2025": {
@@ -13208,7 +13208,7 @@
     "make_name": "BMW",
     "model": "K 1600 GT",
     "photos": [],
-    "state": "pending",
+    "state": "no_photos",
     "year": 2029
   },
   "452:K 1600 GTL:2025": {
@@ -13279,7 +13279,7 @@
     "make_name": "BMW",
     "model": "K 1600 GTL",
     "photos": [],
-    "state": "pending",
+    "state": "no_photos",
     "year": 2029
   },
   "452:M 1000 R:2025": {
@@ -13324,7 +13324,7 @@
     "make_name": "BMW",
     "model": "M 1000 R",
     "photos": [],
-    "state": "pending",
+    "state": "no_photos",
     "year": 2029
   },
   "452:M 1000 RR:2026": {
@@ -13360,7 +13360,7 @@
     "make_name": "BMW",
     "model": "M 1000 RR",
     "photos": [],
-    "state": "pending",
+    "state": "no_photos",
     "year": 2029
   },
   "452:M 1000 RS:2027": {
@@ -13387,7 +13387,7 @@
     "make_name": "BMW",
     "model": "M 1000 RS",
     "photos": [],
-    "state": "pending",
+    "state": "no_photos",
     "year": 2029
   },
   "452:M 1000 XR:2025": {
@@ -13468,7 +13468,7 @@
     "make_name": "BMW",
     "model": "M235",
     "photos": [],
-    "state": "pending",
+    "state": "no_photos",
     "year": 2029
   },
   "452:M240i:2025": {
@@ -13513,7 +13513,7 @@
     "make_name": "BMW",
     "model": "M240i",
     "photos": [],
-    "state": "pending",
+    "state": "no_photos",
     "year": 2029
   },
   "452:M2:2025": {
@@ -13558,7 +13558,7 @@
     "make_name": "BMW",
     "model": "M2",
     "photos": [],
-    "state": "pending",
+    "state": "no_photos",
     "year": 2029
   },
   "452:M340i:2025": {
@@ -13620,8 +13620,19 @@
     "make_id": 452,
     "make_name": "BMW",
     "model": "M350",
-    "photos": [],
-    "state": "pending",
+    "photos": [
+      {
+        "hash": "56c8f0c1c599bb63",
+        "path": "photos/45/452_M350_2029/56c8f0c1c599bb63.jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/7/78/BMW_M350_xDrive_Limousine_in_der_BMW_Welt_Bild_1_2026-10-18.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+      },
+      {
+        "hash": "2bcbf01ddb207c11",
+        "path": "photos/45/452_M350_2029/2bcbf01ddb207c11.jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/8/87/BMW_M350_xDrive_Limousine_in_der_BMW_Welt_Bild_2_2026-10-18.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+      }
+    ],
+    "state": "fetched",
     "year": 2029
   },
   "452:M3:2025": {
@@ -13666,7 +13677,7 @@
     "make_name": "BMW",
     "model": "M3",
     "photos": [],
-    "state": "pending",
+    "state": "no_photos",
     "year": 2029
   },
   "452:M440i:2025": {
@@ -13711,7 +13722,7 @@
     "make_name": "BMW",
     "model": "M440i",
     "photos": [],
-    "state": "pending",
+    "state": "no_photos",
     "year": 2029
   },
   "452:M4:2025": {
@@ -13756,7 +13767,7 @@
     "make_name": "BMW",
     "model": "M4",
     "photos": [],
-    "state": "pending",
+    "state": "no_photos",
     "year": 2029
   },
   "452:M5:2025": {
@@ -13801,7 +13812,7 @@
     "make_name": "BMW",
     "model": "M5",
     "photos": [],
-    "state": "pending",
+    "state": "no_photos",
     "year": 2029
   },
   "452:M850i:2025": {
@@ -13864,7 +13875,7 @@
     "make_name": "BMW",
     "model": "R 12 G/S",
     "photos": [],
-    "state": "pending",
+    "state": "no_photos",
     "year": 2029
   },
   "452:R 12 nineT:2025": {
@@ -13909,7 +13920,7 @@
     "make_name": "BMW",
     "model": "R 12 nineT",
     "photos": [],
-    "state": "pending",
+    "state": "no_photos",
     "year": 2029
   },
   "452:R 12:2025": {
@@ -13954,7 +13965,7 @@
     "make_name": "BMW",
     "model": "R 12",
     "photos": [],
-    "state": "pending",
+    "state": "no_photos",
     "year": 2029
   },
   "452:R 1300 GS Adventure:2025": {
@@ -13999,7 +14010,7 @@
     "make_name": "BMW",
     "model": "R 1300 GS Adventure",
     "photos": [],
-    "state": "pending",
+    "state": "no_photos",
     "year": 2029
   },
   "452:R 1300 GS:2025": {
@@ -14044,7 +14055,7 @@
     "make_name": "BMW",
     "model": "R 1300 GS",
     "photos": [],
-    "state": "pending",
+    "state": "no_photos",
     "year": 2029
   },
   "452:R 1300 R:2026": {
@@ -14080,7 +14091,7 @@
     "make_name": "BMW",
     "model": "R 1300 R",
     "photos": [],
-    "state": "pending",
+    "state": "no_photos",
     "year": 2029
   },
   "452:R 1300 RS:2026": {
@@ -14143,7 +14154,7 @@
     "make_name": "BMW",
     "model": "R 1300 RT",
     "photos": [],
-    "state": "pending",
+    "state": "no_photos",
     "year": 2029
   },
   "452:R 18 B:2025": {
@@ -14179,7 +14190,7 @@
     "make_name": "BMW",
     "model": "R 18 B",
     "photos": [],
-    "state": "pending",
+    "state": "no_photos",
     "year": 2029
   },
   "452:R 18 Classic:2025": {
@@ -14215,7 +14226,7 @@
     "make_name": "BMW",
     "model": "R 18 Classic",
     "photos": [],
-    "state": "pending",
+    "state": "no_photos",
     "year": 2029
   },
   "452:R 18 Roctane:2025": {
@@ -14251,7 +14262,7 @@
     "make_name": "BMW",
     "model": "R 18 Roctane",
     "photos": [],
-    "state": "pending",
+    "state": "no_photos",
     "year": 2029
   },
   "452:R 18 Transcontinental:2025": {
@@ -14287,7 +14298,7 @@
     "make_name": "BMW",
     "model": "R 18 Transcontinental",
     "photos": [],
-    "state": "pending",
+    "state": "no_photos",
     "year": 2029
   },
   "452:R 18:2025": {
@@ -14323,7 +14334,7 @@
     "make_name": "BMW",
     "model": "R 18",
     "photos": [],
-    "state": "pending",
+    "state": "no_photos",
     "year": 2029
   },
   "452:S 1000 R:2025": {
@@ -14368,7 +14379,7 @@
     "make_name": "BMW",
     "model": "S 1000 R",
     "photos": [],
-    "state": "pending",
+    "state": "no_photos",
     "year": 2029
   },
   "452:S 1000 RR:2025": {
@@ -14413,7 +14424,7 @@
     "make_name": "BMW",
     "model": "S 1000 RR",
     "photos": [],
-    "state": "pending",
+    "state": "no_photos",
     "year": 2029
   },
   "452:S 1000 XR:2025": {
@@ -14458,7 +14469,7 @@
     "make_name": "BMW",
     "model": "S 1000 XR",
     "photos": [],
-    "state": "pending",
+    "state": "no_photos",
     "year": 2029
   },
   "452:X1:2025": {
@@ -14503,7 +14514,7 @@
     "make_name": "BMW",
     "model": "X1",
     "photos": [],
-    "state": "pending",
+    "state": "no_photos",
     "year": 2029
   },
   "452:X2:2025": {
@@ -14548,7 +14559,7 @@
     "make_name": "BMW",
     "model": "X2",
     "photos": [],
-    "state": "pending",
+    "state": "no_photos",
     "year": 2029
   },
   "452:X3:2025": {
@@ -14593,7 +14604,7 @@
     "make_name": "BMW",
     "model": "X3",
     "photos": [],
-    "state": "pending",
+    "state": "no_photos",
     "year": 2029
   },
   "452:X4:2025": {
@@ -14647,7 +14658,7 @@
     "make_name": "BMW",
     "model": "X5",
     "photos": [],
-    "state": "pending",
+    "state": "no_photos",
     "year": 2029
   },
   "452:X6:2025": {
@@ -14692,7 +14703,7 @@
     "make_name": "BMW",
     "model": "X6",
     "photos": [],
-    "state": "pending",
+    "state": "no_photos",
     "year": 2029
   },
   "452:X7:2025": {
@@ -14737,7 +14748,7 @@
     "make_name": "BMW",
     "model": "X7",
     "photos": [],
-    "state": "pending",
+    "state": "no_photos",
     "year": 2029
   },
   "452:XM:2025": {
@@ -14782,7 +14793,7 @@
     "make_name": "BMW",
     "model": "XM",
     "photos": [],
-    "state": "pending",
+    "state": "no_photos",
     "year": 2029
   },
   "452:Z4:2025": {
@@ -14827,7 +14838,7 @@
     "make_name": "BMW",
     "model": "i3",
     "photos": [],
-    "state": "pending",
+    "state": "no_photos",
     "year": 2029
   },
   "452:i4:2025": {
@@ -14890,7 +14901,7 @@
     "make_name": "BMW",
     "model": "i5",
     "photos": [],
-    "state": "pending",
+    "state": "no_photos",
     "year": 2029
   },
   "452:i7:2025": {
@@ -14935,7 +14946,7 @@
     "make_name": "BMW",
     "model": "i7",
     "photos": [],
-    "state": "pending",
+    "state": "no_photos",
     "year": 2029
   },
   "452:iX3:2027": {
@@ -14962,7 +14973,7 @@
     "make_name": "BMW",
     "model": "iX3",
     "photos": [],
-    "state": "pending",
+    "state": "no_photos",
     "year": 2029
   },
   "452:iX4:2027": {
@@ -14989,7 +15000,7 @@
     "make_name": "BMW",
     "model": "iX4",
     "photos": [],
-    "state": "pending",
+    "state": "no_photos",
     "year": 2029
   },
   "452:iX5:2027": {
@@ -15016,7 +15027,7 @@
     "make_name": "BMW",
     "model": "iX5",
     "photos": [],
-    "state": "pending",
+    "state": "no_photos",
     "year": 2029
   },
   "452:iX:2025": {
@@ -15061,7 +15072,7 @@
     "make_name": "BMW",
     "model": "iX",
     "photos": [],
-    "state": "pending",
+    "state": "no_photos",
     "year": 2029
   },
   "454:EB110:2025": {
@@ -15268,7 +15279,7 @@
     "make_name": "BUGATTI",
     "model": "EB110",
     "photos": [],
-    "state": "pending",
+    "state": "no_photos",
     "year": 2029
   },
   "454:Mistral:2025": {
@@ -15313,7 +15324,7 @@
     "make_name": "BUGATTI",
     "model": "Mistral",
     "photos": [],
-    "state": "pending",
+    "state": "no_photos",
     "year": 2029
   },
   "456:Cooper Convertible:2025": {
@@ -15358,7 +15369,7 @@
     "make_name": "MINI",
     "model": "Cooper Convertible",
     "photos": [],
-    "state": "pending",
+    "state": "no_photos",
     "year": 2029
   },
   "456:Countryman:2025": {
@@ -15403,7 +15414,7 @@
     "make_name": "MINI",
     "model": "Countryman",
     "photos": [],
-    "state": "pending",
+    "state": "no_photos",
     "year": 2029
   },
   "456:Hardtop:2025": {
@@ -15448,7 +15459,7 @@
     "make_name": "MINI",
     "model": "Hardtop",
     "photos": [],
-    "state": "pending",
+    "state": "no_photos",
     "year": 2029
   },
   "460:'34:2025": {
@@ -15493,7 +15504,7 @@
     "make_name": "FORD",
     "model": "'34",
     "photos": [],
-    "state": "pending",
+    "state": "no_photos",
     "year": 2029
   },
   "460:Bronco Sport:2025": {
@@ -15538,7 +15549,7 @@
     "make_name": "FORD",
     "model": "Bronco Sport",
     "photos": [],
-    "state": "pending",
+    "state": "no_photos",
     "year": 2029
   },
   "460:Bronco:2025": {
@@ -15583,7 +15594,7 @@
     "make_name": "FORD",
     "model": "Bronco",
     "photos": [],
-    "state": "pending",
+    "state": "no_photos",
     "year": 2029
   },
   "460:Commercial Chassis:2025": {
@@ -15628,7 +15639,7 @@
     "make_name": "FORD",
     "model": "Commercial Chassis",
     "photos": [],
-    "state": "pending",
+    "state": "no_photos",
     "year": 2029
   },
   "460:E-350:2025": {
@@ -15673,7 +15684,7 @@
     "make_name": "FORD",
     "model": "E-350",
     "photos": [],
-    "state": "pending",
+    "state": "no_photos",
     "year": 2029
   },
   "460:E-450:2025": {
@@ -15718,7 +15729,7 @@
     "make_name": "FORD",
     "model": "E-450",
     "photos": [],
-    "state": "pending",
+    "state": "no_photos",
     "year": 2029
   },
   "460:Ecosport:2025": {
@@ -15835,7 +15846,7 @@
     "make_name": "FORD",
     "model": "Escape",
     "photos": [],
-    "state": "pending",
+    "state": "no_photos",
     "year": 2029
   },
   "460:Expedition MAX:2025": {
@@ -15880,7 +15891,7 @@
     "make_name": "FORD",
     "model": "Expedition MAX",
     "photos": [],
-    "state": "pending",
+    "state": "no_photos",
     "year": 2029
   },
   "460:Expedition:2025": {
@@ -16167,7 +16178,7 @@
     "make_name": "FORD",
     "model": "Expedition",
     "photos": [],
-    "state": "pending",
+    "state": "no_photos",
     "year": 2029
   },
   "460:Explorer:2025": {
@@ -16361,7 +16372,7 @@
     "make_name": "FORD",
     "model": "Explorer",
     "photos": [],
-    "state": "pending",
+    "state": "no_photos",
     "year": 2029
   },
   "460:F-150:2025": {
@@ -16406,7 +16417,7 @@
     "make_name": "FORD",
     "model": "F-150",
     "photos": [],
-    "state": "pending",
+    "state": "no_photos",
     "year": 2029
   },
   "460:F-250:2025": {
@@ -16638,7 +16649,7 @@
     "make_name": "FORD",
     "model": "F-250",
     "photos": [],
-    "state": "pending",
+    "state": "no_photos",
     "year": 2029
   },
   "460:F-350:2025": {
@@ -16683,7 +16694,7 @@
     "make_name": "FORD",
     "model": "F-350",
     "photos": [],
-    "state": "pending",
+    "state": "no_photos",
     "year": 2029
   },
   "460:F-450:2025": {
@@ -16728,7 +16739,7 @@
     "make_name": "FORD",
     "model": "F-450",
     "photos": [],
-    "state": "pending",
+    "state": "no_photos",
     "year": 2029
   },
   "460:F-550:2025": {
@@ -16773,7 +16784,7 @@
     "make_name": "FORD",
     "model": "F-550",
     "photos": [],
-    "state": "pending",
+    "state": "no_photos",
     "year": 2029
   },
   "460:F-600:2025": {
@@ -16818,7 +16829,7 @@
     "make_name": "FORD",
     "model": "F-600",
     "photos": [],
-    "state": "pending",
+    "state": "no_photos",
     "year": 2029
   },
   "460:F-650:2025": {
@@ -16863,7 +16874,7 @@
     "make_name": "FORD",
     "model": "F-650",
     "photos": [],
-    "state": "pending",
+    "state": "no_photos",
     "year": 2029
   },
   "460:F-750:2025": {
@@ -16908,7 +16919,7 @@
     "make_name": "FORD",
     "model": "F-750",
     "photos": [],
-    "state": "pending",
+    "state": "no_photos",
     "year": 2029
   },
   "460:Fiesta:2025": {
@@ -17061,7 +17072,7 @@
     "make_name": "FORD",
     "model": "GT MKII",
     "photos": [],
-    "state": "pending",
+    "state": "no_photos",
     "year": 2029
   },
   "460:Maverick:2025": {
@@ -17106,7 +17117,7 @@
     "make_name": "FORD",
     "model": "Maverick",
     "photos": [],
-    "state": "pending",
+    "state": "no_photos",
     "year": 2029
   },
   "460:Motorhome Chassis:2025": {
@@ -17151,7 +17162,7 @@
     "make_name": "FORD",
     "model": "Motorhome Chassis",
     "photos": [],
-    "state": "pending",
+    "state": "no_photos",
     "year": 2029
   },
   "460:Mustang GTD:2025": {
@@ -17196,7 +17207,7 @@
     "make_name": "FORD",
     "model": "Mustang GTD",
     "photos": [],
-    "state": "pending",
+    "state": "no_photos",
     "year": 2029
   },
   "460:Mustang Mach-E:2025": {
@@ -17241,7 +17252,7 @@
     "make_name": "FORD",
     "model": "Mustang Mach-E",
     "photos": [],
-    "state": "pending",
+    "state": "no_photos",
     "year": 2029
   },
   "460:Mustang:2025": {
@@ -17286,7 +17297,7 @@
     "make_name": "FORD",
     "model": "Mustang",
     "photos": [],
-    "state": "pending",
+    "state": "no_photos",
     "year": 2029
   },
   "460:Ranger:2025": {
@@ -17331,7 +17342,7 @@
     "make_name": "FORD",
     "model": "Ranger",
     "photos": [],
-    "state": "pending",
+    "state": "no_photos",
     "year": 2029
   },
   "460:Transit Connect:2025": {
@@ -17412,7 +17423,7 @@
     "make_name": "FORD",
     "model": "Transit",
     "photos": [],
-    "state": "pending",
+    "state": "no_photos",
     "year": 2029
   },
   "464:Aviator:2025": {
@@ -17457,7 +17468,7 @@
     "make_name": "LINCOLN",
     "model": "Aviator",
     "photos": [],
-    "state": "pending",
+    "state": "no_photos",
     "year": 2029
   },
   "464:Continental:2025": {
@@ -17907,7 +17918,7 @@
     "make_name": "LINCOLN",
     "model": "Corsair",
     "photos": [],
-    "state": "pending",
+    "state": "no_photos",
     "year": 2029
   },
   "464:Nautilus:2025": {
@@ -17952,7 +17963,7 @@
     "make_name": "LINCOLN",
     "model": "Nautilus",
     "photos": [],
-    "state": "pending",
+    "state": "no_photos",
     "year": 2029
   },
   "464:Navigator L:2025": {
@@ -17997,7 +18008,7 @@
     "make_name": "LINCOLN",
     "model": "Navigator L",
     "photos": [],
-    "state": "pending",
+    "state": "no_photos",
     "year": 2029
   },
   "464:Navigator:2025": {
@@ -18042,7 +18053,7 @@
     "make_name": "LINCOLN",
     "model": "Navigator",
     "photos": [],
-    "state": "pending",
+    "state": "no_photos",
     "year": 2029
   },
   "466:ELETRE:2025": {
@@ -18087,7 +18098,7 @@
     "make_name": "LOTUS",
     "model": "ELETRE",
     "photos": [],
-    "state": "pending",
+    "state": "no_photos",
     "year": 2029
   },
   "466:Emira:2025": {
@@ -18132,7 +18143,7 @@
     "make_name": "LOTUS",
     "model": "Emira",
     "photos": [],
-    "state": "pending",
+    "state": "no_photos",
     "year": 2029
   },
   "466:Evora:2025": {
@@ -18249,7 +18260,7 @@
     "make_name": "CHEVROLET",
     "model": "3500HG",
     "photos": [],
-    "state": "pending",
+    "state": "no_photos",
     "year": 2029
   },
   "467:4500HD:2025": {
@@ -18294,7 +18305,7 @@
     "make_name": "CHEVROLET",
     "model": "4500HD",
     "photos": [],
-    "state": "pending",
+    "state": "no_photos",
     "year": 2029
   },
   "467:4500HG:2025": {
@@ -18339,7 +18350,7 @@
     "make_name": "CHEVROLET",
     "model": "4500HG",
     "photos": [],
-    "state": "pending",
+    "state": "no_photos",
     "year": 2029
   },
   "467:4500XD:2025": {
@@ -18384,7 +18395,7 @@
     "make_name": "CHEVROLET",
     "model": "4500XD",
     "photos": [],
-    "state": "pending",
+    "state": "no_photos",
     "year": 2029
   },
   "467:5500HG:2025": {
@@ -18429,7 +18440,7 @@
     "make_name": "CHEVROLET",
     "model": "5500HG",
     "photos": [],
-    "state": "pending",
+    "state": "no_photos",
     "year": 2029
   },
   "467:5500XD:2025": {
@@ -18474,7 +18485,7 @@
     "make_name": "CHEVROLET",
     "model": "5500XD",
     "photos": [],
-    "state": "pending",
+    "state": "no_photos",
     "year": 2029
   },
   "467:5500XG:2025": {
@@ -18519,7 +18530,7 @@
     "make_name": "CHEVROLET",
     "model": "5500XG",
     "photos": [],
-    "state": "pending",
+    "state": "no_photos",
     "year": 2029
   },
   "467:6500XD:2025": {
@@ -18564,7 +18575,7 @@
     "make_name": "CHEVROLET",
     "model": "6500XD",
     "photos": [],
-    "state": "pending",
+    "state": "no_photos",
     "year": 2029
   },
   "467:7500XD:2025": {
@@ -18609,7 +18620,7 @@
     "make_name": "CHEVROLET",
     "model": "7500XD",
     "photos": [],
-    "state": "pending",
+    "state": "no_photos",
     "year": 2029
   },
   "467:Aveo:2025": {
@@ -18690,7 +18701,7 @@
     "make_name": "CHEVROLET",
     "model": "Blazer",
     "photos": [],
-    "state": "pending",
+    "state": "no_photos",
     "year": 2029
   },
   "467:Bolt Incomplete:2025": {
@@ -18753,7 +18764,7 @@
     "make_name": "CHEVROLET",
     "model": "Bolt",
     "photos": [],
-    "state": "pending",
+    "state": "no_photos",
     "year": 2029
   },
   "467:BrightDrop:2025": {
@@ -18798,7 +18809,7 @@
     "make_name": "CHEVROLET",
     "model": "BrightDrop",
     "photos": [],
-    "state": "pending",
+    "state": "no_photos",
     "year": 2029
   },
   "467:Camaro:2025": {
@@ -18951,7 +18962,7 @@
     "make_name": "CHEVROLET",
     "model": "Colorado",
     "photos": [],
-    "state": "pending",
+    "state": "no_photos",
     "year": 2029
   },
   "467:Corvette:2025": {
@@ -18996,7 +19007,7 @@
     "make_name": "CHEVROLET",
     "model": "Corvette",
     "photos": [],
-    "state": "pending",
+    "state": "no_photos",
     "year": 2029
   },
   "467:Cruze:2025": {
@@ -19077,7 +19088,7 @@
     "make_name": "CHEVROLET",
     "model": "Equinox",
     "photos": [],
-    "state": "pending",
+    "state": "no_photos",
     "year": 2029
   },
   "467:Express:2025": {
@@ -19122,7 +19133,7 @@
     "make_name": "CHEVROLET",
     "model": "Express",
     "photos": [],
-    "state": "pending",
+    "state": "no_photos",
     "year": 2029
   },
   "467:Geo Prizm:2025": {
@@ -20339,7 +20350,7 @@
     "make_name": "CHEVROLET",
     "model": "Silverado HD",
     "photos": [],
-    "state": "pending",
+    "state": "no_photos",
     "year": 2029
   },
   "467:Silverado LD:2025": {
@@ -20456,7 +20467,7 @@
     "make_name": "CHEVROLET",
     "model": "Silverado",
     "photos": [],
-    "state": "pending",
+    "state": "no_photos",
     "year": 2029
   },
   "467:Sonic:2025": {
@@ -20573,7 +20584,7 @@
     "make_name": "CHEVROLET",
     "model": "Suburban HD",
     "photos": [],
-    "state": "pending",
+    "state": "no_photos",
     "year": 2029
   },
   "467:Suburban:2025": {
@@ -20618,7 +20629,7 @@
     "make_name": "CHEVROLET",
     "model": "Suburban",
     "photos": [],
-    "state": "pending",
+    "state": "no_photos",
     "year": 2029
   },
   "467:Tahoe:2025": {
@@ -20754,7 +20765,7 @@
     "make_name": "CHEVROLET",
     "model": "Tahoe",
     "photos": [],
-    "state": "pending",
+    "state": "no_photos",
     "year": 2029
   },
   "467:Trailblazer:2025": {
@@ -21153,7 +21164,7 @@
     "make_name": "CHEVROLET",
     "model": "Trailblazer",
     "photos": [],
-    "state": "pending",
+    "state": "no_photos",
     "year": 2029
   },
   "467:Traverse Limited:2025": {
@@ -21234,7 +21245,7 @@
     "make_name": "CHEVROLET",
     "model": "Traverse",
     "photos": [],
-    "state": "pending",
+    "state": "no_photos",
     "year": 2029
   },
   "467:Trax:2025": {
@@ -21279,7 +21290,7 @@
     "make_name": "CHEVROLET",
     "model": "Trax",
     "photos": [],
-    "state": "pending",
+    "state": "no_photos",
     "year": 2029
   },
   "467:Volt:2025": {
@@ -21468,7 +21479,7 @@
     "make_name": "BUICK",
     "model": "Enclave",
     "photos": [],
-    "state": "pending",
+    "state": "no_photos",
     "year": 2029
   },
   "468:Encore GX:2025": {
@@ -21513,7 +21524,7 @@
     "make_name": "BUICK",
     "model": "Encore GX",
     "photos": [],
-    "state": "pending",
+    "state": "no_photos",
     "year": 2029
   },
   "468:Encore:2025": {
@@ -21594,7 +21605,7 @@
     "make_name": "BUICK",
     "model": "Envision",
     "photos": [],
-    "state": "pending",
+    "state": "no_photos",
     "year": 2029
   },
   "468:Envista:2025": {
@@ -21639,7 +21650,7 @@
     "make_name": "BUICK",
     "model": "Envista",
     "photos": [],
-    "state": "pending",
+    "state": "no_photos",
     "year": 2029
   },
   "469:Armored Vehicle:2025": {
@@ -21720,7 +21731,7 @@
     "make_name": "CADILLAC",
     "model": "CT4",
     "photos": [],
-    "state": "pending",
+    "state": "no_photos",
     "year": 2029
   },
   "469:CT5:2025": {
@@ -21765,7 +21776,7 @@
     "make_name": "CADILLAC",
     "model": "CT5",
     "photos": [],
-    "state": "pending",
+    "state": "no_photos",
     "year": 2029
   },
   "469:Celestiq:2025": {
@@ -21810,7 +21821,7 @@
     "make_name": "CADILLAC",
     "model": "Celestiq",
     "photos": [],
-    "state": "pending",
+    "state": "no_photos",
     "year": 2029
   },
   "469:ELR:2025": {
@@ -21891,7 +21902,7 @@
     "make_name": "CADILLAC",
     "model": "Escalade ESV",
     "photos": [],
-    "state": "pending",
+    "state": "no_photos",
     "year": 2029
   },
   "469:Escalade IQ:2025": {
@@ -21936,7 +21947,7 @@
     "make_name": "CADILLAC",
     "model": "Escalade IQ",
     "photos": [],
-    "state": "pending",
+    "state": "no_photos",
     "year": 2029
   },
   "469:Escalade IQL:2026": {
@@ -21972,7 +21983,7 @@
     "make_name": "CADILLAC",
     "model": "Escalade IQL",
     "photos": [],
-    "state": "pending",
+    "state": "no_photos",
     "year": 2029
   },
   "469:Escalade:2025": {
@@ -22017,7 +22028,7 @@
     "make_name": "CADILLAC",
     "model": "Escalade",
     "photos": [],
-    "state": "pending",
+    "state": "no_photos",
     "year": 2029
   },
   "469:Funeral Coach:2025": {
@@ -22098,7 +22109,7 @@
     "make_name": "CADILLAC",
     "model": "Lyriq",
     "photos": [],
-    "state": "pending",
+    "state": "no_photos",
     "year": 2029
   },
   "469:Optiq:2025": {
@@ -22143,7 +22154,7 @@
     "make_name": "CADILLAC",
     "model": "Optiq",
     "photos": [],
-    "state": "pending",
+    "state": "no_photos",
     "year": 2029
   },
   "469:SRX:2025": {
@@ -22251,7 +22262,7 @@
     "make_name": "CADILLAC",
     "model": "Vistiq",
     "photos": [],
-    "state": "pending",
+    "state": "no_photos",
     "year": 2029
   },
   "469:XT4:2025": {
@@ -22332,7 +22343,7 @@
     "make_name": "CADILLAC",
     "model": "XT5",
     "photos": [],
-    "state": "pending",
+    "state": "no_photos",
     "year": 2029
   },
   "469:XT6:2025": {
@@ -22413,7 +22424,7 @@
     "make_name": "GMC",
     "model": "Acadia",
     "photos": [],
-    "state": "pending",
+    "state": "no_photos",
     "year": 2029
   },
   "472:Canyon:2025": {
@@ -22458,7 +22469,7 @@
     "make_name": "GMC",
     "model": "Canyon",
     "photos": [],
-    "state": "pending",
+    "state": "no_photos",
     "year": 2029
   },
   "472:Cruise Origin AV:2025": {
@@ -22539,7 +22550,7 @@
     "make_name": "GMC",
     "model": "Hummer EV Pickup",
     "photos": [],
-    "state": "pending",
+    "state": "no_photos",
     "year": 2029
   },
   "472:Hummer EV SUV:2025": {
@@ -22584,7 +22595,7 @@
     "make_name": "GMC",
     "model": "Hummer EV SUV",
     "photos": [],
-    "state": "pending",
+    "state": "no_photos",
     "year": 2029
   },
   "472:Savana:2025": {
@@ -22746,7 +22757,7 @@
     "make_name": "GMC",
     "model": "Savana",
     "photos": [],
-    "state": "pending",
+    "state": "no_photos",
     "year": 2029
   },
   "472:Sierra HD:2025": {
@@ -22993,7 +23004,7 @@
     "make_name": "GMC",
     "model": "Sierra HD",
     "photos": [],
-    "state": "pending",
+    "state": "no_photos",
     "year": 2029
   },
   "472:Sierra Limited:2025": {
@@ -23074,7 +23085,7 @@
     "make_name": "GMC",
     "model": "Sierra",
     "photos": [],
-    "state": "pending",
+    "state": "no_photos",
     "year": 2029
   },
   "472:Terrain:2025": {
@@ -23190,7 +23201,7 @@
     "make_name": "GMC",
     "model": "Terrain",
     "photos": [],
-    "state": "pending",
+    "state": "no_photos",
     "year": 2029
   },
   "472:Yukon XL:2025": {
@@ -23514,7 +23525,7 @@
     "make_name": "GMC",
     "model": "Yukon XL",
     "photos": [],
-    "state": "pending",
+    "state": "no_photos",
     "year": 2029
   },
   "472:Yukon:2025": {
@@ -23559,7 +23570,7 @@
     "make_name": "GMC",
     "model": "Yukon",
     "photos": [],
-    "state": "pending",
+    "state": "no_photos",
     "year": 2029
   },
   "473:CX-30:2025": {
@@ -23604,7 +23615,7 @@
     "make_name": "MAZDA",
     "model": "CX-30",
     "photos": [],
-    "state": "pending",
+    "state": "no_photos",
     "year": 2029
   },
   "473:CX-50:2025": {
@@ -23649,7 +23660,7 @@
     "make_name": "MAZDA",
     "model": "CX-50",
     "photos": [],
-    "state": "pending",
+    "state": "no_photos",
     "year": 2029
   },
   "473:CX-5:2025": {
@@ -23694,7 +23705,7 @@
     "make_name": "MAZDA",
     "model": "CX-5",
     "photos": [],
-    "state": "pending",
+    "state": "no_photos",
     "year": 2029
   },
   "473:CX-70:2025": {
@@ -23883,7 +23894,7 @@
     "make_name": "MAZDA",
     "model": "MX-5",
     "photos": [],
-    "state": "pending",
+    "state": "no_photos",
     "year": 2029
   },
   "473:Mazda3:2025": {
@@ -23928,7 +23939,7 @@
     "make_name": "MAZDA",
     "model": "Mazda3",
     "photos": [],
-    "state": "pending",
+    "state": "no_photos",
     "year": 2029
   },
   "474:ADV160:2025": {
@@ -23973,7 +23984,7 @@
     "make_name": "HONDA",
     "model": "ADV160",
     "photos": [],
-    "state": "pending",
+    "state": "no_photos",
     "year": 2029
   },
   "474:Accord:2025": {
@@ -24018,7 +24029,7 @@
     "make_name": "HONDA",
     "model": "Accord",
     "photos": [],
-    "state": "pending",
+    "state": "no_photos",
     "year": 2029
   },
   "474:Africa Twin Adventure Sports:2025": {
@@ -24063,7 +24074,7 @@
     "make_name": "HONDA",
     "model": "Africa Twin Adventure Sports",
     "photos": [],
-    "state": "pending",
+    "state": "no_photos",
     "year": 2029
   },
   "474:Africa Twin:2025": {
@@ -24108,7 +24119,7 @@
     "make_name": "HONDA",
     "model": "Africa Twin",
     "photos": [],
-    "state": "pending",
+    "state": "no_photos",
     "year": 2029
   },
   "474:CB-1:2025": {
@@ -24189,7 +24200,7 @@
     "make_name": "HONDA",
     "model": "CB1000F",
     "photos": [],
-    "state": "pending",
+    "state": "no_photos",
     "year": 2029
   },
   "474:CB125:2025": {
@@ -24288,7 +24299,7 @@
     "make_name": "HONDA",
     "model": "CB500 Hornet",
     "photos": [],
-    "state": "pending",
+    "state": "no_photos",
     "year": 2029
   },
   "474:CB500F:2025": {
@@ -24369,7 +24380,7 @@
     "make_name": "HONDA",
     "model": "CB750 Hornet E-Clutch",
     "photos": [],
-    "state": "pending",
+    "state": "no_photos",
     "year": 2029
   },
   "474:CBR1000F:2025": {
@@ -24450,7 +24461,7 @@
     "make_name": "HONDA",
     "model": "CBR1000RR",
     "photos": [],
-    "state": "pending",
+    "state": "no_photos",
     "year": 2029
   },
   "474:CBR500R:2025": {
@@ -24549,7 +24560,7 @@
     "make_name": "HONDA",
     "model": "CBR600RR",
     "photos": [],
-    "state": "pending",
+    "state": "no_photos",
     "year": 2029
   },
   "474:CBR650R:2025": {
@@ -24612,7 +24623,7 @@
     "make_name": "HONDA",
     "model": "CR-V",
     "photos": [],
-    "state": "pending",
+    "state": "no_photos",
     "year": 2029
   },
   "474:CR125R:2025": {
@@ -24801,7 +24812,7 @@
     "make_name": "HONDA",
     "model": "CRF110F",
     "photos": [],
-    "state": "pending",
+    "state": "no_photos",
     "year": 2029
   },
   "474:CRF125F:2025": {
@@ -24846,7 +24857,7 @@
     "make_name": "HONDA",
     "model": "CRF125F",
     "photos": [],
-    "state": "pending",
+    "state": "no_photos",
     "year": 2029
   },
   "474:CRF150R:2025": {
@@ -24891,7 +24902,7 @@
     "make_name": "HONDA",
     "model": "CRF150R",
     "photos": [],
-    "state": "pending",
+    "state": "no_photos",
     "year": 2029
   },
   "474:CRF250F:2025": {
@@ -24945,7 +24956,7 @@
     "make_name": "HONDA",
     "model": "CRF250R",
     "photos": [],
-    "state": "pending",
+    "state": "no_photos",
     "year": 2029
   },
   "474:CRF300F:2026": {
@@ -24981,7 +24992,7 @@
     "make_name": "HONDA",
     "model": "CRF300F",
     "photos": [],
-    "state": "pending",
+    "state": "no_photos",
     "year": 2029
   },
   "474:CRF300L:2025": {
@@ -25026,7 +25037,7 @@
     "make_name": "HONDA",
     "model": "CRF450L",
     "photos": [],
-    "state": "pending",
+    "state": "no_photos",
     "year": 2029
   },
   "474:CRF450R:2025": {
@@ -25071,7 +25082,7 @@
     "make_name": "HONDA",
     "model": "CRF450R",
     "photos": [],
-    "state": "pending",
+    "state": "no_photos",
     "year": 2029
   },
   "474:CRF450RL:2026": {
@@ -25107,7 +25118,7 @@
     "make_name": "HONDA",
     "model": "CRF450RL",
     "photos": [],
-    "state": "pending",
+    "state": "no_photos",
     "year": 2029
   },
   "474:CRF450X:2026": {
@@ -25143,7 +25154,7 @@
     "make_name": "HONDA",
     "model": "CRF450X",
     "photos": [],
-    "state": "pending",
+    "state": "no_photos",
     "year": 2029
   },
   "474:CRF50F:2025": {
@@ -25188,7 +25199,7 @@
     "make_name": "HONDA",
     "model": "CRF50F",
     "photos": [],
-    "state": "pending",
+    "state": "no_photos",
     "year": 2029
   },
   "474:Civic Si:2025": {
@@ -25269,7 +25280,7 @@
     "make_name": "HONDA",
     "model": "Civic Type R",
     "photos": [],
-    "state": "pending",
+    "state": "no_photos",
     "year": 2029
   },
   "474:Civic:2025": {
@@ -25314,7 +25325,7 @@
     "make_name": "HONDA",
     "model": "Civic",
     "photos": [],
-    "state": "pending",
+    "state": "no_photos",
     "year": 2029
   },
   "474:Cota 310RR:2026": {
@@ -25350,7 +25361,7 @@
     "make_name": "HONDA",
     "model": "Cota 310RR",
     "photos": [],
-    "state": "pending",
+    "state": "no_photos",
     "year": 2029
   },
   "474:Cota 4RT 260R:2026": {
@@ -25386,7 +25397,7 @@
     "make_name": "HONDA",
     "model": "Cota 4RT 260R",
     "photos": [],
-    "state": "pending",
+    "state": "no_photos",
     "year": 2029
   },
   "474:DAX 125:2025": {
@@ -25659,7 +25670,7 @@
     "make_name": "HONDA",
     "model": "Fireblade",
     "photos": [],
-    "state": "pending",
+    "state": "no_photos",
     "year": 2029
   },
   "474:Foreman:2025": {
@@ -25704,7 +25715,7 @@
     "make_name": "HONDA",
     "model": "Foreman",
     "photos": [],
-    "state": "pending",
+    "state": "no_photos",
     "year": 2029
   },
   "474:FourTrax Foreman Rubicon:2026": {
@@ -25740,7 +25751,7 @@
     "make_name": "HONDA",
     "model": "FourTrax Foreman Rubicon",
     "photos": [],
-    "state": "pending",
+    "state": "no_photos",
     "year": 2029
   },
   "474:FourTrax Foreman:2026": {
@@ -25776,7 +25787,7 @@
     "make_name": "HONDA",
     "model": "FourTrax Foreman",
     "photos": [],
-    "state": "pending",
+    "state": "no_photos",
     "year": 2029
   },
   "474:FourTrax Rancher:2026": {
@@ -25812,7 +25823,7 @@
     "make_name": "HONDA",
     "model": "FourTrax Rancher",
     "photos": [],
-    "state": "pending",
+    "state": "no_photos",
     "year": 2029
   },
   "474:FourTrax Recon:2026": {
@@ -25848,7 +25859,7 @@
     "make_name": "HONDA",
     "model": "FourTrax Recon",
     "photos": [],
-    "state": "pending",
+    "state": "no_photos",
     "year": 2029
   },
   "474:FourTrax Rubicon:2026": {
@@ -25884,7 +25895,7 @@
     "make_name": "HONDA",
     "model": "FourTrax Rubicon",
     "photos": [],
-    "state": "pending",
+    "state": "no_photos",
     "year": 2029
   },
   "474:Fury:2025": {
@@ -25978,7 +25989,7 @@
     "make_name": "HONDA",
     "model": "Gold Wing Tour",
     "photos": [],
-    "state": "pending",
+    "state": "no_photos",
     "year": 2029
   },
   "474:Gold Wing:2025": {
@@ -26023,7 +26034,7 @@
     "make_name": "HONDA",
     "model": "Gold Wing",
     "photos": [],
-    "state": "pending",
+    "state": "no_photos",
     "year": 2029
   },
   "474:Grom:2025": {
@@ -26086,7 +26097,7 @@
     "make_name": "HONDA",
     "model": "HR-V",
     "photos": [],
-    "state": "pending",
+    "state": "no_photos",
     "year": 2029
   },
   "474:Hawk GT:2025": {
@@ -26193,7 +26204,7 @@
     "make_name": "HONDA",
     "model": "Metropolitan",
     "photos": [],
-    "state": "pending",
+    "state": "no_photos",
     "year": 2029
   },
   "474:Monkey:2025": {
@@ -26256,7 +26267,7 @@
     "make_name": "HONDA",
     "model": "NC750X",
     "photos": [],
-    "state": "pending",
+    "state": "no_photos",
     "year": 2029
   },
   "474:NCW50 (Giorno):2025": {
@@ -26391,7 +26402,7 @@
     "make_name": "HONDA",
     "model": "NT1100",
     "photos": [],
-    "state": "pending",
+    "state": "no_photos",
     "year": 2029
   },
   "474:NX125:2025": {
@@ -26535,7 +26546,7 @@
     "make_name": "HONDA",
     "model": "NX500",
     "photos": [],
-    "state": "pending",
+    "state": "no_photos",
     "year": 2029
   },
   "474:Navi:2025": {
@@ -26580,7 +26591,7 @@
     "make_name": "HONDA",
     "model": "Navi",
     "photos": [],
-    "state": "pending",
+    "state": "no_photos",
     "year": 2029
   },
   "474:Nighthawk 750:2025": {
@@ -26634,7 +26645,7 @@
     "make_name": "HONDA",
     "model": "Odyssey",
     "photos": [],
-    "state": "pending",
+    "state": "no_photos",
     "year": 2029
   },
   "474:PCX:2025": {
@@ -26679,7 +26690,7 @@
     "make_name": "HONDA",
     "model": "PCX",
     "photos": [],
-    "state": "pending",
+    "state": "no_photos",
     "year": 2029
   },
   "474:Pacific Coast:2025": {
@@ -26760,7 +26771,7 @@
     "make_name": "HONDA",
     "model": "Passport",
     "photos": [],
-    "state": "pending",
+    "state": "no_photos",
     "year": 2029
   },
   "474:Pilot:2025": {
@@ -26805,7 +26816,7 @@
     "make_name": "HONDA",
     "model": "Pilot",
     "photos": [],
-    "state": "pending",
+    "state": "no_photos",
     "year": 2029
   },
   "474:Prelude:2026": {
@@ -26841,7 +26852,7 @@
     "make_name": "HONDA",
     "model": "Prelude",
     "photos": [],
-    "state": "pending",
+    "state": "no_photos",
     "year": 2029
   },
   "474:Prologue:2025": {
@@ -26912,7 +26923,7 @@
     "make_name": "HONDA",
     "model": "Prologue",
     "photos": [],
-    "state": "pending",
+    "state": "no_photos",
     "year": 2029
   },
   "474:RC30:2025": {
@@ -27090,7 +27101,7 @@
     "make_name": "HONDA",
     "model": "Rancher",
     "photos": [],
-    "state": "pending",
+    "state": "no_photos",
     "year": 2029
   },
   "474:Rebel 1100:2025": {
@@ -27135,7 +27146,7 @@
     "make_name": "HONDA",
     "model": "Rebel 1100",
     "photos": [],
-    "state": "pending",
+    "state": "no_photos",
     "year": 2029
   },
   "474:Rebel 300:2025": {
@@ -27290,7 +27301,7 @@
     "make_name": "HONDA",
     "model": "Ridgeline",
     "photos": [],
-    "state": "pending",
+    "state": "no_photos",
     "year": 2029
   },
   "474:Rubicon:2025": {
@@ -27335,7 +27346,7 @@
     "make_name": "HONDA",
     "model": "Rubicon",
     "photos": [],
-    "state": "pending",
+    "state": "no_photos",
     "year": 2029
   },
   "474:Ruckus:2026": {
@@ -27438,7 +27449,7 @@
     "make_name": "HONDA",
     "model": "Ruckus",
     "photos": [],
-    "state": "pending",
+    "state": "no_photos",
     "year": 2029
   },
   "474:SCL500:2025": {
@@ -27501,7 +27512,7 @@
     "make_name": "HONDA",
     "model": "SXS1000M (Pioneer 1000)",
     "photos": [],
-    "state": "pending",
+    "state": "no_photos",
     "year": 2029
   },
   "474:SXS1000S (Talon 1000):2026": {
@@ -27537,7 +27548,7 @@
     "make_name": "HONDA",
     "model": "SXS1000S (Talon 1000)",
     "photos": [],
-    "state": "pending",
+    "state": "no_photos",
     "year": 2029
   },
   "474:SXS520M (Pioneer 520):2025": {
@@ -27582,7 +27593,7 @@
     "make_name": "HONDA",
     "model": "SXS520M (Pioneer 520)",
     "photos": [],
-    "state": "pending",
+    "state": "no_photos",
     "year": 2029
   },
   "474:SXS700M (Pioneer 700):2025": {
